@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "你好，世界 —— 博客的第一篇",
+    "date": "2026-05-15",
+    "author": "Hu",
+    "readingTime": "2 min",
+    "tags": ["随笔", "公告"],
+    "summary": "新博客上线啦！介绍一下这里会写些什么、用什么技术搭建。"
+  },
+  {
+    "slug": "markdown-guide",
+    "title": "Markdown 写作速查指南",
+    "date": "2026-05-12",
+    "author": "Hu",
+    "readingTime": "5 min",
+    "tags": ["Markdown", "教程"],
+    "summary": "标题、列表、代码块、表格…一篇就够，常用语法全收录。"
+  },
+  {
+    "slug": "frontend-tips",
+    "title": "我常用的几个前端小技巧",
+    "date": "2026-05-08",
+    "author": "Hu",
+    "readingTime": "6 min",
+    "tags": ["前端", "技巧", "JavaScript"],
+    "summary": "防抖节流、Intersection Observer、CSS 变量主题切换…实战中真正用得上的小招数。"
+  }
+]

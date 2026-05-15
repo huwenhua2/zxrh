@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于 · Hu's Blog</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="./index.html" class="logo">Hu<span>.blog</span></a>
+      <nav class="nav-links">
+        <a href="./index.html">首页</a>
+        <a href="./about.html" class="active">关于</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="切换主题">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="post-article">
+      <h1>关于本站</h1>
+      <p>你好，我是 <strong>Hu</strong>，欢迎来到我的小博客。</p>
+      <p>这里没有花哨的框架，只有最朴素的 HTML / CSS / JavaScript，
+        外加 Markdown 撰写文章。希望它简单、轻、可持续。</p>
+
+      <h2>技术栈</h2>
+      <ul>
+        <li>纯静态站点，零构建步骤</li>
+        <li>Markdown 文章 + <code>marked.js</code> 浏览器端渲染</li>
+        <li><code>highlight.js</code> 代码高亮</li>
+        <li>响应式布局 &amp; 暗色模式</li>
+      </ul>
+
+      <h2>联系方式</h2>
+      <ul>
+        <li>邮箱：hu@example.com</li>
+        <li>GitHub：<a href="https://github.com/" target="_blank" rel="noopener">@hu</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Hu's Blog</p>
+    </div>
+  </footer>
+
+  <script src="./assets/js/theme.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
